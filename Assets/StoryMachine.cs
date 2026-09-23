@@ -48,8 +48,8 @@ public class StoryMachine : MonoBehaviour
     {
         int endInputIndex = storyTemplate.IndexOf('/');
         string inputRequest = storyTemplate.Remove(endInputIndex);
-        inputRequestDisplay.text = "Give me a " + inputRequest + ":";
         storyTemplate = storyTemplate.Remove(0, endInputIndex+1);
+        inputRequestDisplay.text = "Give me a " + inputRequest + ":";
     }
 
     public void AddToStory(string addition)
